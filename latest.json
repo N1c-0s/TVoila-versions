@@ -1,0 +1,51 @@
+{
+ "version": "1.0.32",
+ "build": 32,
+ "date": "2026-12-31",
+ "notes": [
+  "Bouton « 📤 Envoyer un rapport » (Réglages > Avancé, journal de connexion, fenêtre Ma connexion)",
+  "TV : un QR code ouvre le rapport sur le téléphone (même Wi-Fi, lien secret valable 15 min), avec boutons WhatsApp, SMS, E-mail et Copier",
+  "Téléphone : partage direct ; ordinateur : texte à copier ou enregistrer",
+  "Verdict en clair : Wi-Fi faible, fournisseur surchargé le soir, chaîne en particulier, débit trop juste, fournisseur injoignable, ou rien d'anormal",
+  "Contenu : appareil, dernier test de connexion, résumé des 7 derniers jours, chaînes les plus touchées, dernières erreurs, réglages, journal récent",
+  "Jamais d'identifiant, de mot de passe ni d'adresse MAC ; serveurs masqués"
+ ],
+ "files": {
+  "windows": {
+   "name": "TVoila-Windows.exe",
+   "url": "https://raw.githubusercontent.com/N1c-0s/TVoila-versions/main/TVoila-Windows.exe",
+   "size": 8480768,
+   "sha256": "e8839d94e99f0fbed32b6b5632dd56fa8c8d185b83a498fdbf07247da762b780"
+  },
+  "android": {
+   "name": "TVoila-Android.apk",
+   "url": "https://raw.githubusercontent.com/N1c-0s/TVoila-versions/main/TVoila-Android.apk",
+   "size": 13899753,
+   "sha256": "53d37730a475e41dec6948acc98387e38e27f9e7565853bb66518ce098b58a1d"
+  },
+  "androidtv": {
+   "name": "TVoila-AndroidTV.apk",
+   "url": "https://raw.githubusercontent.com/N1c-0s/TVoila-versions/main/TVoila-AndroidTV.apk",
+   "size": 13899801,
+   "sha256": "955bdda726981ef2125f1545b469dbad3c5618db7fe622b1116de681857ba768"
+  },
+  "quest": {
+   "name": "TVoila-MetaQuest.apk",
+   "url": "https://raw.githubusercontent.com/N1c-0s/TVoila-versions/main/TVoila-MetaQuest.apk",
+   "size": 13899885,
+   "sha256": "d41978f21305bcdfe3de81d24581aaa0fbda1b8904081952c427da5b49528ced"
+  },
+  "linux-amd64": {
+   "name": "TVoila-Linux-amd64.deb",
+   "url": "https://raw.githubusercontent.com/N1c-0s/TVoila-versions/main/TVoila-Linux-amd64.deb",
+   "size": 2674504,
+   "sha256": "e1a250c14c4fe658363348d8004692b16732b725b5fa837fb7a48d11432b7f23"
+  },
+  "linux-arm64": {
+   "name": "TVoila-Linux-arm64.deb",
+   "url": "https://raw.githubusercontent.com/N1c-0s/TVoila-versions/main/TVoila-Linux-arm64.deb",
+   "size": 2336888,
+   "sha256": "1ae90f27ad120875b4e3bcaa292f91683b37162f9c16c358c4be26b65c7057de"
+  }
+ }
+}
